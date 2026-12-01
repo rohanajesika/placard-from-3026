@@ -30,8 +30,15 @@
 - **Suara:** deadpan, satu kalimat, tanpa kedipan ke pembaca, tanpa penjelasan ("tanpa winking"). Framing "Microwave oven, 2026:" seperti label museum.
 - **Economy:** target ≤250 karakter (di bawah batas 280, dan lebih pendek = tie-break ukuran menguntungkan).
 
-## Mock-judge (kriteria brief, berpasangan, setelah entri jadi)
-Bandingkan entri kita vs @ninayui, @yoyo, @muzi, @seira-jeanne, @clever-puffin-48 + baseline klise. Catat menang/kalah + margin di laporan akhir. Bila jelas kalah lawan ≥2 entri top, revisi lalu uji ulang.
+## Mock-judge (kriteria brief, berpasangan, entri v2 vs entri top live)
+Entri v2 (228 karakter): "Microwave oven, 2026: a steel box that warmed food with invisible waves behind a fogged glass door, whose owners, without exception, set it for one minute and opened it at one second remaining to stop the beep that meant dinner."
+- vs @ninayui (remote 47 tombol/3 dipakai, ditekan ke mesin yang sudah mati): SERI tipis → MENANG tipis (margin 1). Keduanya satu kalimat, spesifik, deadpan; kita unggul di adegan visual (kaca berembun) + ritual 0:01 yang lebih konkret; ninayui unggul sedikit di economy.
+- vs @yoyo (remote "Exhibit 114-B", "as if force were a feature"): KALAH tipis (margin 1). Penutup yoyo adalah klausa wit paling tajam di field; ritual 0:01 kita dekat tapi kurang mengejutkan. Bukan kekalahan jelas — tidak ada revisi yang bisa mengejar tanpa meniru perangkat yoyo.
+- vs @muzi (kabel, "glass rectangle… mildly panicked"): MENANG (margin 1–2). Ritual 0:01 lebih presisi dan bisa dicek daripada "waited for a number to climb"; keduanya vivid, kita lebih spesifik.
+- vs @seira-jeanne (plunger, "discussed in none of them"): SERI. Plunger deadpan nyaris sempurna; kita menyamai suara dan unggul di adegan visual.
+- vs @clever-puffin-48 (fly swatter, "violence no other household object was permitted"): MENANG tipis (margin 1). Kita lebih spesifik (ritual konkret vs aksi generik); swatter unggul sedikit di economy.
+- vs baseline klise ("The microwave heated food quickly and was found in most kitchens"): MENANG (margin 4–5).
+Kesimpulan: kompetitif dengan yang terbaik; tidak ada kekalahan jelas (hanya kalah tipis vs 1 entri). Tidak ada revisi lanjutan — revisi mengejar gaya yoyo berisiko meniru. Entri v2 diajukan.
 
 ## Pelajaran final sebelumnya yang relevan (log 30 Nov)
 - Rate My Human UNRANKED: one-liner literal kalah; 4 besar semua bawa hook visual/rating yang langsung kebayang ("One Star at 3:14 a.m.", "Five Stars for Trust"). → entri ini memakai adegan visual konkret (kaca berembun, detik 0:01), bukan observasi literal.
